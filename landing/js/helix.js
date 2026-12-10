@@ -11,7 +11,7 @@
     ['Krokee',         'krokee-logo-1200x630.png', 'https://mykrokee.com'],
     ['Israly',         'israly.png',               'https://israly.com'],
     ['Wohl Institute', 'wohl.png',                 'https://wohl-hadassah.org/'],
-    ['RankIt',         'rankit-1200x630.png',      'https://getrankit.com'],
+    ['RankIt',         'rankit.webp',      'https://getrankit.com'],
     ['Urban Boxing',   'urbanboxing.png',          '#solutions'],
   ];
 
