@@ -5,7 +5,7 @@
 
   const BASE = 'assets/';
   const PROJECTS = [
-    ['Tataphone',      'tataphone.png',            'https://tataphone.co.il'],
+    ['Tataphone',      'tataphone.webp',            'https://tataphone.co.il'],
     ['Tibeb Travel',   'tibeb.png',                'https://tibebtravel.com'],
     ['AriaDNA',        'ariadna.png',              'https://ariadna-bio.com'],
     ['Krokee',         'krokee-logo-1200x630.png', 'https://mykrokee.com'],
