@@ -8,11 +8,11 @@
     ['Tataphone',      'tataphone.webp',            'https://tataphone.co.il'],
     ['Tibeb Travel',   'tibeb.png',                'https://tibebtravel.com'],
     ['AriaDNA',        'ariadna.png',              'https://ariadna-bio.com'],
-    ['Krokee',         'krokee-logo-1200x630.png', 'https://mykrokee.com'],
+    ['Krokee',         'krokee.webp', 'https://mykrokee.com'],
     ['Israly',         'israly.png',               'https://israly.com'],
     ['Wohl Institute', 'wohl.png',                 'https://wohl-hadassah.org/'],
     ['RankIt',         'rankit.webp',      'https://getrankit.com'],
-    ['Urban Boxing',   'urbanboxing.png',          '#solutions'],
+    ['Urban Boxing',   'urbanboxing.webp',          '#solutions'],
   ];
 
   // Tuning knobs
