@@ -1,6 +1,6 @@
 /* sudosu.dev - helix.css (hero project helix) */
 .helix{
-  position:relative;width:100%;height:min(74vh,660px);min-height:420px;
+  position:relative;flex:none;width:calc(100% + 80px);margin:0 -40px;height:min(74vh,660px);min-height:420px;
   /* soft fade at top and bottom, hides the loop point */
   -webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);
           mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);

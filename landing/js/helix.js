@@ -52,9 +52,9 @@
 
   let W = 0, H = 0, cardW = 0;
   function resize() {
-    W = root.clientWidth;
+    W = Math.max(root.clientWidth - 80, 0); // 80px = side bleed set in helix.css
     H = root.clientHeight;
-    cardW = Math.min(W * 0.38, 250);
+    cardW = Math.min(W * 0.46, 290);
     levels.forEach(l => l.cards.forEach(c => c.style.width = cardW + 'px'));
     render();
   }
@@ -62,7 +62,8 @@
   let t = 0;
   function render() {
     const radius = Math.min(W * 0.30, 220);
-    const step = H / (N - 1);
+    // Level spacing is taller than a card, so neighbours can never cross
+    const step = cardW * 10 / 16 * 1.18;
     const slope = Math.tan(TILT * Math.PI / 180);
 
     levels.forEach((level, i) => {
@@ -91,7 +92,7 @@
       const width = Math.abs(Math.sin(angle)) * radius * 2;
       level.rung.style.width = width + 'px';
       level.rung.style.transform = `translate(${axisX - width / 2}px,${y}px)`;
-      level.rung.style.zIndex = 40;               // between back and front cards
+      level.rung.style.zIndex = 50;               // between back and front cards
       level.rung.style.opacity = 0.55;
     });
   }
